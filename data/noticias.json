@@ -1,8 +1,18 @@
 {
   "_nota": "Notas del club. Cada una lleva título y bajada en castellano; 'tituloEn' y 'bajadaEn' son opcionales y, cuando están, es lo que se muestra en la versión en inglés. La imagen se recorta a 25 de ancho por 16 de alto.",
   "ejemplo": false,
-  "actualizado": "2026-11-12",
+  "actualizado": "2026-12-15",
   "notas": [
+    {
+      "fecha": "2026-12-15",
+      "titulo": "De la cola al octavo puesto",
+      "bajada": "Lito cerró el Torneo Final de la Primera Divisional C en el octavo lugar, con 26 puntos. Después de la fecha 8 estaba anteúltimo con 6; en las nueve fechas siguientes sumó 20, con seis triunfos al hilo en el medio. Bella Vista salió campeón y subió directo a la Segunda Profesional, y Sportivo Bella Italia lo acompaña tras ganarle 2-0 a Deutscher la final por el segundo ascenso, en el Parque Viera.",
+      "tituloEn": "From the bottom to eighth place",
+      "bajadaEn": "Lito finished the Primera Divisional C Final tournament in eighth place, with 26 points. After round 8 the team was second from bottom with 6; over the next nine rounds it took 20, including six wins in a row. Bella Vista won the title and went straight up to the Segunda Profesional, and Sportivo Bella Italia join them after beating Deutscher 2-0 in the play-off final for the second promotion spot, at Parque Viera.",
+      "imagen": "assets/img/noticias/torneo-final.jpg",
+      "etiqueta": "Divisional C",
+      "enlace": ""
+    },
     {
       "fecha": "2026-11-09",
       "titulo": "Hasta los penales con Danubio",
